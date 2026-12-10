@@ -1,66 +1,70 @@
-# 2Y Calculator V2
+# 2Y Calculator
 
-A responsive scientific calculator and unit converter built with vanilla HTML, CSS, and JavaScript. This version keeps the original retro calculator look while separating the code into maintainable files.
+**2Y Calculator** is a modern, responsive calculator designed to make everyday and scientific calculations simple and convenient.
 
 ## Features
 
-- Basic arithmetic: addition, subtraction, multiplication, division, and powers
-- Scientific functions: sine, cosine, tangent, logarithms, square root, square, reciprocal, and factorial
-- Degree/radian mode
-- Percentage calculations (for addition/subtraction, the percentage is calculated from the first operand)
-- Memory keys: MC, MR, M+, and M−
-- Calculation history with local persistence and CSV export
-- Length, weight, volume, and temperature conversion
-- Light/dark theme preference saved between visits
-- Keyboard input, responsive layout, and share/copy actions
-- About section with developer profile and email contact links
-- No external libraries or network dependencies
+- Basic arithmetic: addition, subtraction, multiplication, and division
+- Scientific calculations: trigonometric functions, logarithms, powers, square roots, and factorials
+- Degree and radian modes
+- Memory functions
+- Unit conversion for length, weight, volume, and temperature
+- Calculation history
+- Light and dark themes
+- Keyboard support
+- Copy and share calculation results
+- Mobile-friendly interface
+- Offline support after the app has been loaded successfully
 
-## Run locally
+## Technologies Used
 
-No build step is required. Open `index.html` in a modern browser. For the most consistent browser behavior, serve the folder with a local static server, for example:
+- HTML5
+- CSS3
+- JavaScript
+- Progressive Web App (PWA)
+- Service Workers
+- Local Storage
 
-```bash
-python -m http.server 8000
-```
+## Installation
 
-Then open `http://localhost:8000`.
+### Use on Android
 
-## Keyboard shortcuts
+1. Open the published website in Google Chrome.
+2. Tap the three-dot menu.
+3. Select **Install app** or **Add to Home screen**.
+4. Follow the instructions to install it.
 
-| Key | Action |
-|---|---|
-| `0`–`9` | Enter a digit |
-| `.` | Decimal point |
-| `+ - * / ^` | Select an operation |
-| `Enter` or `=` | Calculate |
-| `Backspace` | Delete last digit |
-| `Escape` | Clear current calculation |
-| `%` | Percentage |
+### Use on iPhone
 
-## Notes on percentage behavior
+1. Open the website in Safari.
+2. Tap the **Share** button.
+3. Select **Add to Home Screen**.
+4. Tap **Add**.
 
-For `A + B%` and `A - B%`, the app calculates B percent of A. For example, `200 + 10%` gives `220`, and `200 - 10%` gives `180`. In other contexts, `%` converts the current number to a fraction of 100.
+## Run Locally
 
-## Project structure
+1. Clone this repository:
 
-```text
-2Y-Calculator-V2/
-├── index.html
-├── README.md
-├── css/
-│   └── styles.css
-└── js/
-    ├── app.js
-    ├── calculator.js
-    └── converter.js
-```
+   ```bash
+   git clone https://github.com/jossyyonas62/2Y-Calculator.git
+   ```
 
-## Limitations
+2. Open the project folder.
+3. Open `index.html` in your browser.
 
-- Arithmetic is performed using JavaScript floating-point numbers, so extremely precise decimal or financial calculations should use a decimal arithmetic library.
-- History is stored in the current browser's local storage and is not synchronized between devices.
-- This is a client-side app; it has no account system or cloud backup.
+## Deployment
+
+This project can be published using **GitHub Pages**.
+
+1. Open the repository's **Settings**.
+2. Select **Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select the `main` branch and `/ (root)` folder.
+5. Click **Save**.
+
+Your website will be available at:
+
+`https://jossyyonas62.github.io/2Y-Calculator/`
 
 ## Developer
 
@@ -69,16 +73,6 @@ For `A + B%` and `A - B%`, the app calculates B percent of A. For example, `200 
 - GitHub: https://github.com/jossyyonas62
 - Email: Jossyyonas62@gmail.com
 
-The GitHub and email links are also available from the in-app menu and About section.
+---
 
-
-## Install on Android (PWA)
-
-1. Publish this folder to a static HTTPS host such as GitHub Pages.
-2. Open the published HTTPS address in Chrome on Android.
-3. Open Chrome's menu and choose **Install app** or **Add to Home screen**.
-4. Confirm the installation. The app will appear on your home screen.
-
-The app includes a web app manifest, app icons, and a service worker. It can load offline after the first successful online visit and service-worker installation.
-
-For iPhone, open the HTTPS site in Safari, tap **Share**, then choose **Add to Home Screen**.
+*2Y Calculator - Simple, useful, and accessible calculations.*
